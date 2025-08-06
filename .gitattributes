@@ -1,0 +1,3 @@
+*.fa text eol=lf
+*.gtf text eol=lf
+*.ipynb text eol=lf
