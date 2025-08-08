@@ -1,0 +1,7 @@
+# data
+*.fa
+*.fai
+*.gtf
+*.tsv
+data/
+results/
